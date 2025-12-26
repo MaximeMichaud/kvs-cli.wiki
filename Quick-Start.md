@@ -4,8 +4,8 @@ Get up and running with KVS-CLI in 5 minutes.
 
 ## Prerequisites
 
-*   KVS-CLI \[\[Installation|installed]]
-*   Access to a KVS installation
+- KVS-CLI [[Installation|installed]]
+- Access to a KVS installation
 
 ## Step 1: Navigate to Your KVS Installation
 
@@ -27,19 +27,21 @@ kvs system:status
 
 You should see output like:
 
-    KVS System Status
-    =================
+```
+KVS System Status
+=================
 
-    Installation
-    ------------
-     KVS Path      /var/www/kvs
-     KVS Version   6.3.2
+Installation
+------------
+ KVS Path      /var/www/kvs
+ KVS Version   6.3.2
 
-    Database
-    --------
-     Host          127.0.0.1
-     Database      kvs_production
-     MySQL Version 8.0.35
+Database
+--------
+ Host          127.0.0.1
+ Database      kvs_production
+ MySQL Version 8.0.35
+```
 
 ## Step 3: Explore Content
 
@@ -135,13 +137,15 @@ kvs eval 'print_r(DB::query("SELECT COUNT(*) FROM ktvs_videos"));'
 kvs shell
 ```
 
-    kvs>>> Video::count()
-    => 1523
+```
+kvs>>> Video::count()
+=> 1523
 
-    kvs>>> User::find(5)
-    => ["user_id" => 5, "username" => "admin", ...]
+kvs>>> User::find(5)
+=> ["user_id" => 5, "username" => "admin", ...]
 
-    kvs>>> exit
+kvs>>> exit
+```
 
 ## Common Workflows
 
@@ -188,5 +192,5 @@ kvs user list --fields=email --format=csv | tail -n +2 > emails.txt
 
 ## Next Steps
 
-*   \[\[Home]] - Full command reference
-*   \[\[Configuration]] - Advanced options
+- [[Home]] - Full command reference
+- [[Configuration]] - Advanced options

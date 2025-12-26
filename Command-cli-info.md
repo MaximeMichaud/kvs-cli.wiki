@@ -44,19 +44,20 @@ kvs cli:info
 ```
 
 Output:
-
-    OS:              Linux 6.1.0-18-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.76-1 (2024-02-01) x86_64
-    Shell:           /bin/bash
-    PHP binary:      /usr/bin/php
-    PHP version:     8.3.6
-    php.ini used:    /etc/php/8.3/cli/php.ini
-    MySQL binary:    /usr/bin/mariadb
-    MySQL version:   10.11.6 (MariaDB)
-    KVS CLI root:    /usr/local/bin/kvs.phar
-    KVS CLI PHAR:    /usr/local/bin/kvs
-    KVS CLI version: 1.0.0
-    KVS path:        /var/www/html/kvs
-    KVS version:     6.3.2
+```
+OS:              Linux 6.1.0-18-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.76-1 (2024-02-01) x86_64
+Shell:           /bin/bash
+PHP binary:      /usr/bin/php
+PHP version:     8.3.6
+php.ini used:    /etc/php/8.3/cli/php.ini
+MySQL binary:    /usr/bin/mariadb
+MySQL version:   10.11.6 (MariaDB)
+KVS CLI root:    /usr/local/bin/kvs.phar
+KVS CLI PHAR:    /usr/local/bin/kvs
+KVS CLI version: 1.0.0
+KVS path:        /var/www/html/kvs
+KVS version:     6.3.2
+```
 
 ### Output as JSON
 
@@ -65,7 +66,6 @@ kvs cli:info --format=json
 ```
 
 Output:
-
 ```json
 {
     "os": "Linux 6.1.0-18-amd64 #1 SMP PREEMPT_DYNAMIC ...",
@@ -110,7 +110,6 @@ kvs info
 ```
 
 If `KVS path` shows `<not detected>`, you need to either:
-
-*   Run the command from within your KVS directory
-*   Use the `--path` option
-*   Set the `KVS_PATH` environment variable
+- Run the command from within your KVS directory
+- Use the `--path` option
+- Set the `KVS_PATH` environment variable

@@ -110,22 +110,24 @@ kvs config list --show-protected
 
 Output:
 
-    KVS Configuration
-    =================
+```
+KVS Configuration
+=================
 
-    Project Configuration
-    ---------------------
-     Project Name      My Video Site
-     Version           6.3.2
-     Installation Path /var/www/kvs
-     Project URL       https://example.com
+Project Configuration
+---------------------
+ Project Name      My Video Site
+ Version           6.3.2
+ Installation Path /var/www/kvs
+ Project URL       https://example.com
 
-    Database Configuration
-    ----------------------
-     Host       127.0.0.1
-     Database   kvs_production
-     Login      kvs_user
-     Password   **********
+Database Configuration
+----------------------
+ Host       127.0.0.1
+ Database   kvs_production
+ Login      kvs_user
+ Password   **********
+```
 
 ### Get Specific Value
 
@@ -152,10 +154,12 @@ kvs config set db.host 192.168.1.100 --backup
 
 Output:
 
-    Backup created: /var/www/kvs/admin/include/setup_db.php.backup.20240115143022
-    Configuration updated: db.host = 192.168.1.100
-    Testing database connection...
-    Database connection successful.
+```
+Backup created: /var/www/kvs/admin/include/setup_db.php.backup.20240115143022
+Configuration updated: db.host = 192.168.1.100
+Testing database connection...
+Database connection successful.
+```
 
 ### Edit Configuration
 
@@ -169,8 +173,10 @@ kvs config edit --file=main
 
 The file opens in `$EDITOR` (or `nano` by default). After saving:
 
-    Configuration file edited successfully.
-    Validating PHP syntax... OK
+```
+Configuration file edited successfully.
+Validating PHP syntax... OK
+```
 
 ### Scripting Examples
 
@@ -192,10 +198,10 @@ fi
 
 Some configuration values are considered sensitive and are hidden by default:
 
-*   `db.pass` - Database password
-*   `db.password` - Database password (alias)
-*   `license.key` - License key
-*   `security.key` - Security key
+- `db.pass` - Database password
+- `db.password` - Database password (alias)
+- `license.key` - License key
+- `security.key` - Security key
 
 Use `--show-protected` to display these values:
 
@@ -213,16 +219,18 @@ kvs config get db.hostt
 
 Output:
 
-    Configuration key not found: db.hostt
-    Did you mean one of these?
-      - db.host
+```
+Configuration key not found: db.hostt
+Did you mean one of these?
+  - db.host
+```
 
 ## Aliases
 
-*   `kvs conf`
-*   `kvs cfg`
+- `kvs conf`
+- `kvs cfg`
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-system-check|system:check]] - Run health checks
+- [[Command-system-status|system:status]] - Show system status
+- [[Command-system-check|system:check]] - Run health checks

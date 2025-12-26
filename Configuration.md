@@ -6,24 +6,24 @@ KVS-CLI is designed to work with minimal configuration by automatically detectin
 
 KVS-CLI searches for your KVS installation in this order:
 
-1.  **`--path` CLI option** (highest priority)
-    ```bash
-    kvs --path=/var/www/kvs system:status
-    ```
+1. **`--path` CLI option** (highest priority)
+   ```bash
+   kvs --path=/var/www/kvs system:status
+   ```
 
-2.  **`KVS_PATH` environment variable**
-    ```bash
-    export KVS_PATH=/var/www/kvs
-    kvs system:status
-    ```
+2. **`KVS_PATH` environment variable**
+   ```bash
+   export KVS_PATH=/var/www/kvs
+   kvs system:status
+   ```
 
-3.  **Current directory** (walks up the directory tree)
-    ```bash
-    cd /var/www/kvs
-    kvs system:status
-    ```
+3. **Current directory** (walks up the directory tree)
+   ```bash
+   cd /var/www/kvs
+   kvs system:status
+   ```
 
-### Setting KVS\_PATH Permanently
+### Setting KVS_PATH Permanently
 
 ```bash
 # ~/.bashrc or ~/.zshrc
@@ -34,7 +34,9 @@ export KVS_PATH=/var/www/kvs
 
 KVS-CLI reads database credentials from:
 
-    /path/to/kvs/admin/include/setup_db.php
+```
+/path/to/kvs/admin/include/setup_db.php
+```
 
 ### Environment Variable Overrides
 
@@ -221,15 +223,12 @@ kvs -vvv video list   # Very verbose
 ### Common Issues
 
 **"KVS installation not found":**
-
-*   Verify KVS\_PATH is set correctly
-*   Check that `admin/include/setup_db.php` exists
+- Verify KVS_PATH is set correctly
+- Check that `admin/include/setup_db.php` exists
 
 **"Database connection failed":**
-
-*   Check credentials in `setup_db.php`
-*   Verify MySQL/MariaDB is running
+- Check credentials in `setup_db.php`
+- Verify MySQL/MariaDB is running
 
 **"Permission denied":**
-
-*   Run with appropriate user (`www-data`, etc.)
+- Run with appropriate user (`www-data`, etc.)

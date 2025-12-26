@@ -65,10 +65,10 @@ kvs category disable <id>
 
 ## Default Fields
 
-*   `category_id` - Category ID
-*   `title` - Category title
-*   `dir` - Directory/slug
-*   `status` - Status with color
+- `category_id` - Category ID
+- `title` - Category title
+- `dir` - Directory/slug
+- `status` - Status with color
 
 ## Examples
 
@@ -145,11 +145,11 @@ done
 
 ## Aliases
 
-*   `kvs categories`
-*   `kvs content:category`
+- `kvs categories`
+- `kvs content:category`
 
 ## See Also
 
-*   \[\[Command-tag|tag]] - Manage tags
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-album|album]] - Manage albums
+- [[Command-tag|tag]] - Manage tags
+- [[Command-video|video]] - Manage videos
+- [[Command-album|album]] - Manage albums

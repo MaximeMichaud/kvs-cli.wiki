@@ -4,17 +4,17 @@ This guide covers all methods of installing KVS-CLI.
 
 ## Requirements
 
-*   **PHP 8.1 or higher** (8.2+ recommended for best performance)
-*   **KVS 6.x** installation
-*   **MySQL 8.0+ or MariaDB 10.6+**
-*   **Linux or macOS** (Windows users should use WSL)
+- **PHP 8.1 or higher** (8.2+ recommended for best performance)
+- **KVS 6.x** installation
+- **MySQL 8.0+ or MariaDB 10.6+**
+- **Linux or macOS** (Windows users should use WSL)
 
 ### PHP Extensions Required
 
-*   `pdo_mysql` - Database connectivity
-*   `json` - JSON parsing
-*   `mbstring` - Unicode support
-*   `readline` - Interactive shell (optional)
+- `pdo_mysql` - Database connectivity
+- `json` - JSON parsing
+- `mbstring` - Unicode support
+- `readline` - Interactive shell (optional)
 
 ## Installation Methods
 
@@ -149,9 +149,9 @@ kvs completion fish > ~/.config/fish/completions/kvs.fish
 
 ### "KVS installation not found"
 
-1.  Navigate to the KVS directory: `cd /path/to/kvs`
-2.  Use `--path` option: `kvs --path=/path/to/kvs system:status`
-3.  Set environment variable: `export KVS_PATH=/path/to/kvs`
+1. Navigate to the KVS directory: `cd /path/to/kvs`
+2. Use `--path` option: `kvs --path=/path/to/kvs system:status`
+3. Set environment variable: `export KVS_PATH=/path/to/kvs`
 
 ### "Database connection failed"
 
@@ -172,6 +172,6 @@ sudo chown $USER:$USER /usr/local/bin/kvs
 
 ## Next Steps
 
-*   \[\[Quick-Start]] - Learn basic usage
-*   \[\[Configuration]] - Advanced options
-*   \[\[Home]] - Command reference
+- [[Quick-Start]] - Learn basic usage
+- [[Configuration]] - Advanced options
+- [[Home]] - Command reference

@@ -33,10 +33,10 @@ kvs model list [options]
 
 ## Default Fields
 
-*   `model_id` - Model ID
-*   `title` - Model name
-*   `dir` - Directory/slug
-*   `rating` - Rating (0-5 scale)
+- `model_id` - Model ID
+- `title` - Model name
+- `dir` - Directory/slug
+- `rating` - Rating (0-5 scale)
 
 ## Examples
 
@@ -89,11 +89,11 @@ kvs model list --format=json > models.json
 
 ## Aliases
 
-*   `kvs models`
-*   `kvs content:model`
+- `kvs models`
+- `kvs content:model`
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-album|album]] - Manage albums
-*   \[\[Command-dvd|dvd]] - Manage DVDs
+- [[Command-video|video]] - Manage videos
+- [[Command-album|album]] - Manage albums
+- [[Command-dvd|dvd]] - Manage DVDs

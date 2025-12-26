@@ -152,10 +152,10 @@ fi
 
 ## Aliases
 
-*   `kvs eval-php`
+- `kvs eval-php`
 
 ## See Also
 
-*   \[\[Command-eval-file|eval-file]] - Execute PHP file
-*   \[\[Command-shell|shell]] - Interactive shell
-*   \[\[Command-config|config]] - View configuration
+- [[Command-eval-file|eval-file]] - Execute PHP file
+- [[Command-shell|shell]] - Interactive shell
+- [[Command-config|config]] - View configuration

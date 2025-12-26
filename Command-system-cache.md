@@ -55,12 +55,14 @@ kvs cache clear
 
 Output:
 
-    Clearing all caches...
-     ✓ Blocks cache cleared (156 files)
-     ✓ Config cache cleared (12 files)
-     ✓ Templates cache cleared (89 files)
+```
+Clearing all caches...
+ ✓ Blocks cache cleared (156 files)
+ ✓ Config cache cleared (12 files)
+ ✓ Templates cache cleared (89 files)
 
-    Cache cleared successfully.
+Cache cleared successfully.
+```
 
 ### Clear Specific Cache
 
@@ -83,16 +85,18 @@ kvs cache stats
 
 Output:
 
-    Cache Statistics
-    ================
+```
+Cache Statistics
+================
 
-    Type          Files    Size      Last Modified
-    ──────────────────────────────────────────────
-    Blocks        156      12.3 MB   5 minutes ago
-    Config        12       45.6 KB   1 hour ago
-    Templates     89       2.1 MB    30 minutes ago
-    ──────────────────────────────────────────────
-    Total         257      14.4 MB
+Type          Files    Size      Last Modified
+──────────────────────────────────────────────
+Blocks        156      12.3 MB   5 minutes ago
+Config        12       45.6 KB   1 hour ago
+Templates     89       2.1 MB    30 minutes ago
+──────────────────────────────────────────────
+Total         257      14.4 MB
+```
 
 ### Scripting Examples
 
@@ -109,9 +113,9 @@ kvs maintenance off
 
 ## Aliases
 
-*   `kvs cache`
+- `kvs cache`
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-maintenance|maintenance]] - Maintenance mode
+- [[Command-system-status|system:status]] - Show system status
+- [[Command-maintenance|maintenance]] - Maintenance mode

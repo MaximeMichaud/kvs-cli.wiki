@@ -51,12 +51,12 @@ kvs album show <id>
 
 ## Default Fields
 
-*   `album_id` - Album ID
-*   `title` - Album title
-*   `status` - Status with color
-*   `user_id` - Owner user ID
-*   `rating` - Rating (0-5 scale)
-*   `album_viewed` - View count
+- `album_id` - Album ID
+- `title` - Album title
+- `status` - Status with color
+- `user_id` - Owner user ID
+- `rating` - Rating (0-5 scale)
+- `album_viewed` - View count
 
 ## Examples
 
@@ -130,11 +130,11 @@ kvs album list --format=json > all_albums.json
 
 ## Aliases
 
-*   `kvs albums`
-*   `kvs content:album`
+- `kvs albums`
+- `kvs content:album`
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-user|user]] - Manage users
-*   \[\[Command-comment|comment]] - Manage comments
+- [[Command-video|video]] - Manage videos
+- [[Command-user|user]] - Manage users
+- [[Command-comment|comment]] - Manage comments

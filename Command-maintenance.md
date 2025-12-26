@@ -30,8 +30,10 @@ kvs maintenance on
 
 Output:
 
-    Maintenance mode enabled.
-    Visitors will now see the maintenance page.
+```
+Maintenance mode enabled.
+Visitors will now see the maintenance page.
+```
 
 ### Disable Maintenance Mode
 
@@ -41,8 +43,10 @@ kvs maintenance off
 
 Output:
 
-    Maintenance mode disabled.
-    Website is now accessible to visitors.
+```
+Maintenance mode disabled.
+Website is now accessible to visitors.
+```
 
 ### Check Status
 
@@ -52,13 +56,17 @@ kvs maintenance status
 
 Output:
 
-    Maintenance mode: DISABLED
-    Website is accessible to visitors.
+```
+Maintenance mode: DISABLED
+Website is accessible to visitors.
+```
 
 Or:
 
-    Maintenance mode: ENABLED
-    Visitors are seeing the maintenance page.
+```
+Maintenance mode: ENABLED
+Visitors are seeing the maintenance page.
+```
 
 ### Common Workflows
 
@@ -110,10 +118,10 @@ echo "Deployment completed successfully!"
 
 ## Aliases
 
-*   `kvs maint`
+- `kvs maint`
 
 ## See Also
 
-*   \[\[Command-system-backup|system:backup]] - Create backups
-*   \[\[Command-system-cache|system:cache]] - Clear cache
-*   \[\[Command-system-status|system:status]] - Check status
+- [[Command-system-backup|system:backup]] - Create backups
+- [[Command-system-cache|system:cache]] - Clear cache
+- [[Command-system-status|system:status]] - Check status

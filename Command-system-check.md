@@ -27,120 +27,115 @@ Checks if a newer version of KVS is available.
 
 ### PHP Compatibility
 
-*   PHP version meets KVS requirements
-*   Compatibility with current KVS version
+- PHP version meets KVS requirements
+- Compatibility with current KVS version
 
 ### PHP Extensions
 
 Checks for required extensions:
-
-*   `mysqli` - Database connectivity
-*   `curl` - HTTP requests
-*   `zlib` - Compression
-*   `simplexml` - XML parsing
-*   `gd` - Image processing
-*   `mbstring` - Unicode support
-*   `ioncube` - License verification (if used)
+- `mysqli` - Database connectivity
+- `curl` - HTTP requests
+- `zlib` - Compression
+- `simplexml` - XML parsing
+- `gd` - Image processing
+- `mbstring` - Unicode support
+- `ioncube` - License verification (if used)
 
 ### System Tools
 
 Checks for external tools:
-
-*   **FFmpeg** - Video processing
-*   **ImageMagick** - Image processing
-*   **mysqldump** - Database backups
+- **FFmpeg** - Video processing
+- **ImageMagick** - Image processing
+- **mysqldump** - Database backups
 
 ### Memcached
 
-*   Extension installed
-*   Server connectivity
-*   Memory configuration
+- Extension installed
+- Server connectivity
+- Memory configuration
 
 ### OPcache
 
-*   Extension enabled
-*   JIT configuration
-*   Memory settings
+- Extension enabled
+- JIT configuration
+- Memory settings
 
 ### PHP Settings
 
 Validates critical PHP settings:
-
-*   `upload_max_filesize`
-*   `post_max_size`
-*   `memory_limit`
-*   `max_execution_time`
-*   `max_input_time`
+- `upload_max_filesize`
+- `post_max_size`
+- `memory_limit`
+- `max_execution_time`
+- `max_input_time`
 
 ### Cron Status
 
 Checks last run times for:
-
-*   Main cron job
-*   Conversion cron
-*   Optimization cron
-*   Other scheduled tasks
+- Main cron job
+- Conversion cron
+- Optimization cron
+- Other scheduled tasks
 
 ### MySQL/MariaDB
 
-*   Server version
-*   Configuration recommendations
-*   Performance settings
+- Server version
+- Configuration recommendations
+- Performance settings
 
 ### System Load
 
-*   CPU load average
-*   IO wait percentage
-*   Memory usage
+- CPU load average
+- IO wait percentage
+- Memory usage
 
 ### Disk Space
 
 Checks free space on:
-
-*   KVS installation path
-*   Content storage path
-*   Temp directories
+- KVS installation path
+- Content storage path
+- Temp directories
 
 ### Internet Connectivity
 
 Tests outbound connectivity for:
-
-*   License verification
-*   Update checks
-*   External services
+- License verification
+- Update checks
+- External services
 
 ### End of Life Status
 
 Checks EOL status for:
-
-*   PHP version
-*   MySQL/MariaDB version
-*   Operating system (if detectable)
+- PHP version
+- MySQL/MariaDB version
+- Operating system (if detectable)
 
 ## Output
 
 ### Table Format (Default)
 
-    KVS System Check
-    ================
+```
+KVS System Check
+================
 
-    Check                    Status  Details
-    ─────────────────────────────────────────────────────
-    KVS Update              ✓ OK    Version 6.3.2 is current
-    PHP Version             ✓ OK    PHP 8.2.15
-    PHP Extensions          ✓ OK    All required extensions loaded
-    FFmpeg                  ✓ OK    6.0.0 at /usr/bin/ffmpeg
-    ImageMagick             ✓ OK    7.1.0 at /usr/bin/convert
-    Memcached               ✓ OK    Connected to 127.0.0.1:11211
-    OPcache                 ⚠ WARN  JIT not enabled
-    Cron Status             ✓ OK    Last run 5 minutes ago
-    MySQL Version           ✓ OK    MySQL 8.0.35
-    Disk Space (KVS)        ✓ OK    45.2 GB free (90.4% available)
-    Disk Space (Content)    ⚠ WARN  15.3 GB free (12.5% available)
-    PHP EOL                 ✓ OK    PHP 8.2 supported until 2026-12-08
-    MySQL EOL               ✓ OK    MySQL 8.0 supported until 2026-04-30
+Check                    Status  Details
+─────────────────────────────────────────────────────
+KVS Update              ✓ OK    Version 6.3.2 is current
+PHP Version             ✓ OK    PHP 8.2.15
+PHP Extensions          ✓ OK    All required extensions loaded
+FFmpeg                  ✓ OK    6.0.0 at /usr/bin/ffmpeg
+ImageMagick             ✓ OK    7.1.0 at /usr/bin/convert
+Memcached               ✓ OK    Connected to 127.0.0.1:11211
+OPcache                 ⚠ WARN  JIT not enabled
+Cron Status             ✓ OK    Last run 5 minutes ago
+MySQL Version           ✓ OK    MySQL 8.0.35
+Disk Space (KVS)        ✓ OK    45.2 GB free (90.4% available)
+Disk Space (Content)    ⚠ WARN  15.3 GB free (12.5% available)
+PHP EOL                 ✓ OK    PHP 8.2 supported until 2026-12-08
+MySQL EOL               ✓ OK    MySQL 8.0 supported until 2026-04-30
 
-    Summary: 11 passed, 2 warnings, 0 errors
+Summary: 11 passed, 2 warnings, 0 errors
+```
 
 ### JSON Format
 
@@ -182,8 +177,10 @@ kvs check --quiet-ok
 
 Only shows warnings and errors:
 
-    ⚠ OPcache: JIT not enabled
-    ⚠ Disk Space (Content): 15.3 GB free (12.5% available)
+```
+⚠ OPcache: JIT not enabled
+⚠ Disk Space (Content): 15.3 GB free (12.5% available)
+```
 
 ## Examples
 
@@ -232,10 +229,10 @@ exit 0
 
 ## Aliases
 
-*   `kvs check`
+- `kvs check`
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-config|config]] - View configuration
-*   \[\[Command-dev-debug|dev:debug]] - Debug information
+- [[Command-system-status|system:status]] - Show system status
+- [[Command-config|config]] - View configuration
+- [[Command-dev-debug|dev:debug]] - Debug information

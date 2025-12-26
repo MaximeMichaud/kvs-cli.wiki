@@ -47,16 +47,18 @@ kvs log --list
 
 Output:
 
-    Available Log Files
-    ===================
+```
+Available Log Files
+===================
 
-    Type        Size      Last Modified
-    ──────────────────────────────────────
-    cron        12.3 MB   5 minutes ago
-    api         45.6 MB   2 minutes ago
-    uploader    8.9 MB    1 hour ago
-    conversion  23.4 MB   10 minutes ago
-    error       1.2 MB    3 hours ago
+Type        Size      Last Modified
+──────────────────────────────────────
+cron        12.3 MB   5 minutes ago
+api         45.6 MB   2 minutes ago
+uploader    8.9 MB    1 hour ago
+conversion  23.4 MB   10 minutes ago
+error       1.2 MB    3 hours ago
+```
 
 ### View Recent Log Entries
 
@@ -87,7 +89,9 @@ kvs log cron --clear
 
 Output:
 
-    Cleared cron log (was 12.3 MB)
+```
+Cleared cron log (was 12.3 MB)
+```
 
 ### Scripting Examples
 
@@ -104,10 +108,10 @@ kvs log conversion --tail=20
 
 ## Aliases
 
-*   `kvs log`
-*   `kvs logs`
+- `kvs log`
+- `kvs logs`
 
 ## See Also
 
-*   \[\[Command-dev-debug|dev:debug]] - Debug information
-*   \[\[Command-system-status|system:status]] - System status
+- [[Command-dev-debug|dev:debug]] - Debug information
+- [[Command-system-status|system:status]] - System status

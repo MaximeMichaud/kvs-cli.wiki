@@ -78,15 +78,15 @@ kvs user:purge 0
 
 ## Safety Features
 
-1.  **Confirmation Prompt**: Without `--force`, you'll be asked to confirm the deletion
-2.  **Dry Run Mode**: Use `--dry-run` to see exactly what would be deleted
-3.  **Status-Based**: Only affects users with the specified status
+1. **Confirmation Prompt**: Without `--force`, you'll be asked to confirm the deletion
+2. **Dry Run Mode**: Use `--dry-run` to see exactly what would be deleted
+3. **Status-Based**: Only affects users with the specified status
 
 ## Aliases
 
-*   `kvs users:purge`
+- `kvs users:purge`
 
 ## See Also
 
-*   \[\[Command-user|user]] - Manage users
-*   \[\[Command-comment|comment]] - Manage comments
+- [[Command-user|user]] - Manage users
+- [[Command-comment|comment]] - Manage comments

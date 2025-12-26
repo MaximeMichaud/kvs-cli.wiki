@@ -31,10 +31,10 @@ kvs plugin list [options]
 
 ## Default Fields
 
-*   `plugin_id` - Plugin ID
-*   `name` - Plugin name
-*   `version` - Plugin version
-*   `status` - Plugin status
+- `plugin_id` - Plugin ID
+- `name` - Plugin name
+- `version` - Plugin version
+- `status` - Plugin status
 
 ## Examples
 
@@ -46,13 +46,15 @@ kvs plugin list
 
 Output:
 
-    Installed Plugins
-    =================
+```
+Installed Plugins
+=================
 
-     ID  Name              Version  Status
-     1   SEO Optimization  2.1.0    Active
-     2   Social Sharing    1.5.2    Active
-     3   Analytics         1.0.0    Disabled
+ ID  Name              Version  Status
+ 1   SEO Optimization  2.1.0    Active
+ 2   Social Sharing    1.5.2    Active
+ 3   Analytics         1.0.0    Disabled
+```
 
 ### Output Formats
 
@@ -75,9 +77,9 @@ kvs plugin list --fields=name,version
 
 ## Aliases
 
-*   `kvs plugins`
+- `kvs plugins`
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - System status
-*   \[\[Command-config|config]] - Configuration
+- [[Command-system-status|system:status]] - System status
+- [[Command-config|config]] - Configuration

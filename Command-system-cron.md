@@ -38,14 +38,16 @@ kvs cron
 
 Output:
 
-    Running KVS cron jobs...
+```
+Running KVS cron jobs...
 
-     ✓ Main cron completed (2.3s)
-     ✓ Conversion cron completed (15.7s)
-     ✓ Optimization cron completed (1.2s)
-     ✓ Postponed tasks completed (0.5s)
+ ✓ Main cron completed (2.3s)
+ ✓ Conversion cron completed (15.7s)
+ ✓ Optimization cron completed (1.2s)
+ ✓ Postponed tasks completed (0.5s)
 
-    All cron jobs completed successfully.
+All cron jobs completed successfully.
+```
 
 ### Run Specific Job
 
@@ -75,9 +77,9 @@ kvs cron optimize
 
 ## Aliases
 
-*   `kvs cron`
+- `kvs cron`
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-system-check|system:check]] - Check cron status
+- [[Command-system-status|system:status]] - Show system status
+- [[Command-system-check|system:check]] - Check cron status

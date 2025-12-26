@@ -52,20 +52,19 @@ kvs comment stats
 ```
 
 Displays:
-
-*   Total comments
-*   Comments on videos
-*   Comments on albums
-*   Recent activity (last 7 days)
-*   Top commenters
+- Total comments
+- Comments on videos
+- Comments on albums
+- Recent activity (last 7 days)
+- Top commenters
 
 ## Default Fields
 
-*   `comment_id` - Comment ID
-*   `object_type` - Type (video/album)
-*   `object_id` - Video/Album ID
-*   `user_id` - Author user ID
-*   `comment` - Comment text (truncated)
+- `comment_id` - Comment ID
+- `object_type` - Type (video/album)
+- `object_id` - Video/Album ID
+- `user_id` - Author user ID
+- `comment` - Comment text (truncated)
 
 ## Examples
 
@@ -122,21 +121,23 @@ kvs comment stats
 
 Example output:
 
-    Comment Statistics
-    ==================
+```
+Comment Statistics
+==================
 
-    Overview
-    --------
-     Total Comments     1,234
-     Video Comments     1,100
-     Album Comments     134
-     Last 7 Days        87
+Overview
+--------
+ Total Comments     1,234
+ Video Comments     1,100
+ Album Comments     134
+ Last 7 Days        87
 
-    Top Commenters
-    --------------
-     user123            156 comments
-     jane_doe           98 comments
-     john_smith         76 comments
+Top Commenters
+--------------
+ user123            156 comments
+ jane_doe           98 comments
+ john_smith         76 comments
+```
 
 ### Scripting Examples
 
@@ -163,11 +164,11 @@ kvs comment list --format=json | jq '[group_by(.object_id) | .[] | {video: .[0].
 
 ## Aliases
 
-*   `kvs comments`
-*   `kvs content:comment`
+- `kvs comments`
+- `kvs content:comment`
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-album|album]] - Manage albums
-*   \[\[Command-user|user]] - Manage users
+- [[Command-video|video]] - Manage videos
+- [[Command-album|album]] - Manage albums
+- [[Command-user|user]] - Manage users
