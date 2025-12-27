@@ -12,59 +12,59 @@
 
 **Content Commands**
 
-* [[Command-video|video]]
-* [[Command-album|album]]
-* [[Command-user|user]]
-* [[Command-user-purge|user:purge]]
-* [[Command-comment|comment]]
-* [[Command-category|category]]
-* [[Command-tag|tag]]
-* [[Command-model|model]]
-* [[Command-dvd|dvd]]
+* [[video|Command-video]]
+* [[album|Command-album]]
+* [[user|Command-user]]
+* [[user:purge|Command-user-purge]]
+* [[comment|Command-comment]]
+* [[category|Command-category]]
+* [[tag|Command-tag]]
+* [[model|Command-model]]
+* [[dvd|Command-dvd]]
 
 ***
 
 **System Commands**
 
-* [[Command-system-status|system:status]]
-* [[Command-system-check|system:check]]
-* [[Command-system-cache|system:cache]]
-* [[Command-system-cron|system:cron]]
-* [[Command-system-backup|system:backup]]
-* [[Command-system-benchmark|system:benchmark]]
-* [[Command-queue|queue]]
-* [[Command-maintenance|maintenance]]
+* [[system:status|Command-system-status]]
+* [[system:check|Command-system-check]]
+* [[system:cache|Command-system-cache]]
+* [[system:cron|Command-system-cron]]
+* [[system:backup|Command-system-backup]]
+* [[system:benchmark|Command-system-benchmark]]
+* [[queue|Command-queue]]
+* [[maintenance|Command-maintenance]]
 
 ***
 
 **Database Commands**
 
-* [[Command-db-export|db:export]]
-* [[Command-db-import|db:import]]
+* [[db:export|Command-db-export]]
+* [[db:import|Command-db-import]]
 
 ***
 
 **Development Commands**
 
-* [[Command-eval|eval]]
-* [[Command-eval-file|eval-file]]
-* [[Command-shell|shell]]
-* [[Command-config|config]]
-* [[Command-plugin|plugin]]
-* [[Command-cli-info|cli:info]]
-* [[Command-dev-debug|dev:debug]]
-* [[Command-dev-log|dev:log]]
+* [[eval|Command-eval]]
+* [[eval-file|Command-eval-file]]
+* [[shell|Command-shell]]
+* [[config|Command-config]]
+* [[plugin|Command-plugin]]
+* [[cli:info|Command-cli-info]]
+* [[dev:debug|Command-dev-debug]]
+* [[dev:log|Command-dev-log]]
 
 ***
 
 **Video Commands**
 
-* [[Command-video-formats|video:formats]]
-* [[Command-video-screenshots|video:screenshots]]
+* [[video:formats|Command-video-formats]]
+* [[video:screenshots|Command-video-screenshots]]
 
 ***
 
 **Utility Commands**
 
-* [[Command-self-update|self-update]]
-* [[Command-completion|completion]]
+* [[self-update|Command-self-update]]
+* [[completion|Command-completion]]
