@@ -40,14 +40,12 @@ kvs db:export
 
 Output:
 
-```
-Exporting database...
- Database: kvs_production
- Tables: 156
+    Exporting database...
+     Database: kvs_production
+     Tables: 156
 
-Exported to: kvs_production_20240115_143022.sql
-Size: 245.6 MB
-```
+    Exported to: kvs_production_20240115_143022.sql
+    Size: 245.6 MB
 
 ### Export with Compression
 
@@ -119,11 +117,11 @@ echo "Backup saved: $BACKUP"
 
 ## Aliases
 
-- `kvs database:export`
-- `kvs db:dump`
+*   `kvs database:export`
+*   `kvs db:dump`
 
 ## See Also
 
-- [[Command-db-import|db:import]] - Import database
-- [[Command-system-backup|system:backup]] - Full backup
-- [[Command-maintenance|maintenance]] - Maintenance mode
+*   \[\[Command-db-import|db:import]] - Import database
+*   \[\[Command-system-backup|system:backup]] - Full backup
+*   \[\[Command-maintenance|maintenance]] - Maintenance mode

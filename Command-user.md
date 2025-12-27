@@ -54,11 +54,11 @@ kvs user show <id>
 
 ## Default Fields
 
-- `user_id` - User ID
-- `username` - Username
-- `email` - Email address
-- `status` - Status with color
-- `display_name` - Display name
+*   `user_id` - User ID
+*   `username` - Username
+*   `email` - Email address
+*   `status` - Status with color
+*   `display_name` - Display name
 
 ## Examples
 
@@ -155,11 +155,11 @@ kvs user list --format=json | jq '.[] | select(.total_videos > 10)'
 
 ## Aliases
 
-- `kvs users`
-- `kvs content:user`
+*   `kvs users`
+*   `kvs content:user`
 
 ## See Also
 
-- [[Command-user-purge|user:purge]] - Bulk delete users
-- [[Command-video|video]] - Manage videos
-- [[Command-comment|comment]] - Manage comments
+*   \[\[Command-user-purge|user:purge]] - Bulk delete users
+*   \[\[Command-video|video]] - Manage videos
+*   \[\[Command-comment|comment]] - Manage comments

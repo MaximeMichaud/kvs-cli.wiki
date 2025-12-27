@@ -33,10 +33,10 @@ kvs dvd list [options]
 
 ## Default Fields
 
-- `dvd_id` - DVD ID
-- `title` - DVD title
-- `dir` - Directory/slug
-- `rating` - Rating (0-5 scale)
+*   `dvd_id` - DVD ID
+*   `title` - DVD title
+*   `dir` - Directory/slug
+*   `rating` - Rating (0-5 scale)
 
 ## Examples
 
@@ -87,10 +87,10 @@ kvs dvd list --format=json > dvds.json
 
 ## Aliases
 
-- `kvs dvds`
-- `kvs content:dvd`
+*   `kvs dvds`
+*   `kvs content:dvd`
 
 ## See Also
 
-- [[Command-video|video]] - Manage videos
-- [[Command-model|model]] - Manage models
+*   \[\[Command-video|video]] - Manage videos
+*   \[\[Command-model|model]] - Manage models

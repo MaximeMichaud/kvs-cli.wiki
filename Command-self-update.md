@@ -34,14 +34,12 @@ kvs self-update --check
 
 Output:
 
-```
-Current version: 1.0.0
-Checking for updates...
+    Current version: 1.0.0
+    Checking for updates...
 
-New version available: 1.1.0 (current: 1.0.0)
+    New version available: 1.1.0 (current: 1.0.0)
 
-Run 'kvs self-update' to install the update.
-```
+    Run 'kvs self-update' to install the update.
 
 ### Update to Latest Stable
 
@@ -51,21 +49,19 @@ kvs self-update
 
 Output:
 
-```
-Current version: 1.0.0
-Checking for updates...
+    Current version: 1.0.0
+    Checking for updates...
 
-New version available: 1.1.0 (current: 1.0.0)
+    New version available: 1.1.0 (current: 1.0.0)
 
-Update to version 1.1.0? [Y/n] y
+    Update to version 1.1.0? [Y/n] y
 
-Downloading from https://github.com/.../kvs.phar...
-Verifying new version...
-New version verified.
-Installing update...
+    Downloading from https://github.com/.../kvs.phar...
+    Verifying new version...
+    New version verified.
+    Installing update...
 
-Updated KVS CLI to 1.1.0.
-```
+    Updated KVS CLI to 1.1.0.
 
 ### Skip Confirmation
 
@@ -91,19 +87,17 @@ kvs self-update --dev
 
 Output:
 
-```
-Current version: 1.0.0
-Fetching latest dev build from CI...
-Extracting...
-Verifying...
-New version verified.
+    Current version: 1.0.0
+    Fetching latest dev build from CI...
+    Extracting...
+    Verifying...
+    New version verified.
 
-⚠ Dev builds may be unstable.
-Update to latest dev build? [y/N] y
+    ⚠ Dev builds may be unstable.
+    Update to latest dev build? [y/N] y
 
-Installing...
-Updated to dev build: KVS-CLI 1.1.0-dev.abc1234
-```
+    Installing...
+    Updated to dev build: KVS-CLI 1.1.0-dev.abc1234
 
 ### Permission Issues
 
@@ -130,16 +124,14 @@ kvs self-update
 
 Output:
 
-```
-Self-update only works for PHAR installations.
-If installed via git, use: git pull && composer install
-```
+    Self-update only works for PHAR installations.
+    If installed via git, use: git pull && composer install
 
 ## Aliases
 
-- `kvs selfupdate`
-- `kvs self:update`
+*   `kvs selfupdate`
+*   `kvs self:update`
 
 ## See Also
 
-- [[Installation|Installation]] - Installation methods
+*   \[\[Installation|Installation]] - Installation methods

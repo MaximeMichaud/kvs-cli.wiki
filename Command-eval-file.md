@@ -31,9 +31,10 @@ The following variables are available in your script:
 
 ## Available Classes
 
-Same as [[Command-eval|eval]] command:
-- `Video`, `User`, `Album`, `Category`, `Tag`, `DVD`, `Model_`
-- `DB::query()`, `DB::escape()`, `DB::exec()`
+Same as \[\[Command-eval|eval]] command:
+
+*   `Video`, `User`, `Album`, `Category`, `Tag`, `DVD`, `Model_`
+*   `DB::query()`, `DB::escape()`, `DB::exec()`
 
 ## Examples
 
@@ -159,9 +160,9 @@ foreach ($orphans as $video) {
 
 ## Aliases
 
-- `kvs eval:file`
+*   `kvs eval:file`
 
 ## See Also
 
-- [[Command-eval|eval]] - Execute inline PHP code
-- [[Command-shell|shell]] - Interactive shell
+*   \[\[Command-eval|eval]] - Execute inline PHP code
+*   \[\[Command-shell|shell]] - Interactive shell

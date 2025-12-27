@@ -62,26 +62,24 @@ kvs shell
 
 Output:
 
-```
-========================================
-         KVS Interactive Shell
-========================================
-PHP 8.2.15 on Linux
+    ========================================
+             KVS Interactive Shell
+    ========================================
+    PHP 8.2.15 on Linux
 
-Variables:
-  $kvsConfig - KVS configuration
-  $db        - Database connection
+    Variables:
+      $kvsConfig - KVS configuration
+      $db        - Database connection
 
-Classes:
-  Video, User, Album, Category, Tag, DVD
-  DB::query() - Run SQL queries
+    Classes:
+      Video, User, Album, Category, Tag, DVD
+      DB::query() - Run SQL queries
 
-Type 'help' for PsySH help
-Type 'exit' or Ctrl+D to quit
-========================================
+    Type 'help' for PsySH help
+    Type 'exit' or Ctrl+D to quit
+    ========================================
 
-kvs>>>
-```
+    kvs>>>
 
 ### Basic Operations
 
@@ -219,17 +217,18 @@ kvs>>> foreach ($videos as $v) {
 ### Tab Completion
 
 Press Tab for auto-completion of:
-- Variable names
-- Class names
-- Method names
+
+*   Variable names
+*   Class names
+*   Method names
 
 ## Aliases
 
-- `kvs console`
-- `kvs repl`
+*   `kvs console`
+*   `kvs repl`
 
 ## See Also
 
-- [[Command-eval|eval]] - Execute inline PHP code
-- [[Command-eval-file|eval-file]] - Execute PHP file
-- [[Command-config|config]] - View configuration
+*   \[\[Command-eval|eval]] - Execute inline PHP code
+*   \[\[Command-eval-file|eval-file]] - Execute PHP file
+*   \[\[Command-config|config]] - View configuration

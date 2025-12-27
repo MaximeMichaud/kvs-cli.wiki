@@ -54,12 +54,12 @@ kvs video show <id>
 
 When using `--format=table` (default):
 
-- `video_id` - Video ID
-- `title` - Video title
-- `status` - Status with color
-- `user_id` - Owner user ID
-- `rating` - Rating (0-5 scale)
-- `video_viewed` - View count
+*   `video_id` - Video ID
+*   `title` - Video title
+*   `status` - Status with color
+*   `user_id` - Owner user ID
+*   `rating` - Rating (0-5 scale)
+*   `video_viewed` - View count
 
 ## Examples
 
@@ -176,12 +176,12 @@ done
 
 ## Aliases
 
-- `kvs videos`
-- `kvs content:video`
+*   `kvs videos`
+*   `kvs content:video`
 
 ## See Also
 
-- [[Command-video-formats|video:formats]] - Manage video formats
-- [[Command-video-screenshots|video:screenshots]] - Manage screenshots
-- [[Command-user|user]] - Manage users
-- [[Command-comment|comment]] - Manage comments
+*   \[\[Command-video-formats|video:formats]] - Manage video formats
+*   \[\[Command-video-screenshots|video:screenshots]] - Manage screenshots
+*   \[\[Command-user|user]] - Manage users
+*   \[\[Command-comment|comment]] - Manage comments

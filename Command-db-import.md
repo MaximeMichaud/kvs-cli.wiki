@@ -40,19 +40,17 @@ kvs db:import backup.sql
 
 Output:
 
-```
-Importing database from backup.sql...
- Size: 245.6 MB
- ⚠ This will overwrite all existing data!
+    Importing database from backup.sql...
+     Size: 245.6 MB
+     ⚠ This will overwrite all existing data!
 
-Confirm import? [y/N] y
+    Confirm import? [y/N] y
 
-Importing... done.
- Tables: 156
- Time: 45.3 seconds
+    Importing... done.
+     Tables: 156
+     Time: 45.3 seconds
 
-Database imported successfully.
-```
+    Database imported successfully.
 
 ### Import Compressed Files
 
@@ -131,11 +129,11 @@ echo "Restore complete!"
 
 ## Aliases
 
-- `kvs database:import`
-- `kvs db:restore`
+*   `kvs database:import`
+*   `kvs db:restore`
 
 ## See Also
 
-- [[Command-db-export|db:export]] - Export database
-- [[Command-system-backup|system:backup]] - Full backup/restore
-- [[Command-maintenance|maintenance]] - Maintenance mode
+*   \[\[Command-db-export|db:export]] - Export database
+*   \[\[Command-system-backup|system:backup]] - Full backup/restore
+*   \[\[Command-maintenance|maintenance]] - Maintenance mode

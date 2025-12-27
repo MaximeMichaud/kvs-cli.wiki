@@ -57,10 +57,10 @@ kvs tag disable <id>
 
 ## Default Fields
 
-- `tag_id` - Tag ID
-- `tag` - Tag name
-- `dir` - Directory/slug
-- `status` - Status with color
+*   `tag_id` - Tag ID
+*   `tag` - Tag name
+*   `dir` - Directory/slug
+*   `status` - Status with color
 
 ## Examples
 
@@ -136,11 +136,11 @@ done
 
 ## Aliases
 
-- `kvs tags`
-- `kvs content:tag`
+*   `kvs tags`
+*   `kvs content:tag`
 
 ## See Also
 
-- [[Command-category|category]] - Manage categories
-- [[Command-video|video]] - Manage videos
-- [[Command-album|album]] - Manage albums
+*   \[\[Command-category|category]] - Manage categories
+*   \[\[Command-video|video]] - Manage videos
+*   \[\[Command-album|album]] - Manage albums

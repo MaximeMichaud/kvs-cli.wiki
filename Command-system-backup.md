@@ -40,15 +40,13 @@ kvs backup --create
 
 Output:
 
-```
-Creating full backup...
- ✓ Exporting database... (45.2 MB)
- ✓ Archiving files... (1.2 GB)
- ✓ Compressing...
+    Creating full backup...
+     ✓ Exporting database... (45.2 MB)
+     ✓ Archiving files... (1.2 GB)
+     ✓ Compressing...
 
-Backup created: /var/www/kvs/backups/backup-20240115-143022.tar.gz
-Size: 892.3 MB
-```
+    Backup created: /var/www/kvs/backups/backup-20240115-143022.tar.gz
+    Size: 892.3 MB
 
 ### Create Database-Only Backup
 
@@ -70,16 +68,14 @@ kvs backup --list
 
 Output:
 
-```
-Available Backups
-=================
+    Available Backups
+    =================
 
-File                              Type    Size      Date
-────────────────────────────────────────────────────────────
-backup-20240115-143022.tar.gz     full    892.3 MB  2024-01-15 14:30
-backup-20240114-020000.tar.gz     full    891.1 MB  2024-01-14 02:00
-backup-20240113-db.sql.gz         db      45.2 MB   2024-01-13 02:00
-```
+    File                              Type    Size      Date
+    ────────────────────────────────────────────────────────────
+    backup-20240115-143022.tar.gz     full    892.3 MB  2024-01-15 14:30
+    backup-20240114-020000.tar.gz     full    891.1 MB  2024-01-14 02:00
+    backup-20240113-db.sql.gz         db      45.2 MB   2024-01-13 02:00
 
 ### Restore from Backup
 
@@ -115,10 +111,10 @@ echo "Backup completed: $BACKUP_DIR/backup-$DATE-*.tar.gz"
 
 ## Aliases
 
-- `kvs backup`
+*   `kvs backup`
 
 ## See Also
 
-- [[Command-db-export|db:export]] - Export database
-- [[Command-db-import|db:import]] - Import database
-- [[Command-maintenance|maintenance]] - Maintenance mode
+*   \[\[Command-db-export|db:export]] - Export database
+*   \[\[Command-db-import|db:import]] - Import database
+*   \[\[Command-maintenance|maintenance]] - Maintenance mode

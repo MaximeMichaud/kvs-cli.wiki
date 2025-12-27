@@ -1,36 +1,69 @@
-# KVS-CLI
+# KVS-CLI Documentation
 
-**KVS-CLI** is a command-line interface for managing [KVS (Kernel Video Sharing)](https://www.kernel-video-sharing.com/) installations. Inspired by [WP-CLI](https://wp-cli.org/), it provides powerful commands for content management, system administration, and development tasks.
+**KVS-CLI** is a command-line interface for managing [KVS (Kernel Video Sharing)](http://kernel-team.com) installations. Inspired by [WP-CLI](https://wp-cli.org/), it provides a powerful set of commands for content management, system administration, and development tasks.
+
+## Quick Links
+
+| Section | Description |
+|---------|-------------|
+| [Installation](installation) | How to install and configure KVS-CLI |
+| [Quick Start](quickstart) | Get up and running in 5 minutes |
+| [Command Reference](commands/) | Complete list of all commands |
+| [Configuration](configuration) | Configuration options and environment variables |
+| [Internal Architecture](internal/) | For developers: how KVS-CLI works |
 
 ## Requirements
 
-- **PHP 8.1+** (8.2+ recommended)
-- **KVS 6.x** installation
-- **MySQL/MariaDB** database access
-- **Linux/macOS** (Windows via WSL)
+*   **PHP 8.1+** (8.2+ recommended)
+*   **KVS 6.x** installation
+*   **MySQL/MariaDB** database access
+*   **Linux/macOS** (Windows via WSL)
 
-## Quick Install
+## Installation
+
+### PHAR (Recommended)
 
 ```bash
+# Download latest release
 curl -LO https://github.com/MaximeMichaud/kvs-cli/releases/latest/download/kvs.phar
+
+# Make executable
 chmod +x kvs.phar
+
+# Move to PATH (optional)
 sudo mv kvs.phar /usr/local/bin/kvs
+
+# Verify installation
 kvs --version
 ```
 
-See [[Installation]] for detailed instructions.
+### From Source
+
+```bash
+git clone https://github.com/MaximeMichaud/kvs-cli.git
+cd kvs-cli
+composer install
+./bin/kvs --version
+```
 
 ## Basic Usage
 
 ```bash
+# Navigate to your KVS installation
 cd /path/to/kvs
+
+# Check system status
 kvs system:status
+
+# List videos
 kvs video list
+
+# Show user details
 kvs user show 5
+
+# Run health checks
 kvs check
 ```
-
-See [[Quick-Start]] for more examples.
 
 ## Command Categories
 
@@ -38,74 +71,125 @@ See [[Quick-Start]] for more examples.
 
 | Command | Description |
 |---------|-------------|
-| [[Command-video]] | Manage videos |
-| [[Command-album]] | Manage photo albums |
-| [[Command-user]] | Manage users |
-| [[Command-comment]] | Manage comments |
-| [[Command-category]] | Manage categories |
-| [[Command-tag]] | Manage tags |
-| [[Command-model]] | Manage models/performers |
-| [[Command-dvd]] | Manage DVDs/channels |
+| [`video`](commands/video) | Manage videos (list, show) |
+| [`album`](commands/album) | Manage photo albums |
+| [`user`](commands/user) | Manage users |
+| [`comment`](commands/comment) | Manage comments |
+| [`category`](commands/category) | Manage categories |
+| [`tag`](commands/tag) | Manage tags |
+| [`model`](commands/model) | Manage models/performers |
+| [`dvd`](commands/dvd) | Manage DVDs/channels |
 
 ### System Administration
 
 | Command | Description |
 |---------|-------------|
-| [[Command-system-status]] | Show system status |
-| [[Command-system-check]] | Run health checks |
-| [[Command-system-cache]] | Manage cache |
-| [[Command-system-cron]] | Run cron jobs |
-| [[Command-system-backup]] | Create/restore backups |
-| [[Command-system-benchmark]] | Run performance benchmarks |
-| [[Command-queue]] | Manage background tasks queue |
-| [[Command-maintenance]] | Maintenance mode |
+| [`system:status`](commands/system-status) | Show system status |
+| [`system:check`](commands/system-check) | Run health checks |
+| [`system:cache`](commands/system-cache) | Manage cache |
+| [`system:cron`](commands/system-cron) | Run cron jobs |
+| [`system:backup`](commands/system-backup) | Create/restore backups |
+| [`maintenance`](commands/maintenance) | Enable/disable maintenance mode |
 
 ### Database Operations
 
 | Command | Description |
 |---------|-------------|
-| [[Command-db-export]] | Export database |
-| [[Command-db-import]] | Import database |
+| [`db:export`](commands/db-export) | Export database to SQL |
+| [`db:import`](commands/db-import) | Import database from SQL |
 
 ### Development Tools
 
 | Command | Description |
 |---------|-------------|
-| [[Command-eval]] | Execute PHP code |
-| [[Command-eval-file]] | Execute PHP file |
-| [[Command-shell]] | Interactive PHP shell |
-| [[Command-config]] | View/edit configuration |
-| [[Command-plugin]] | List plugins |
-| [[Command-cli-info]] | CLI environment info |
-| [[Command-dev-debug]] | Debug mode |
-| [[Command-dev-log]] | View logs |
+| [`eval`](commands/eval) | Execute PHP code |
+| [`shell`](commands/shell) | Interactive PHP shell |
+| [`config`](commands/config) | View/edit configuration |
+| [`dev:debug`](commands/dev-debug) | Debug information |
+| [`dev:log`](commands/dev-log) | View logs |
 
 ### Utility Commands
 
 | Command | Description |
 |---------|-------------|
-| [[Command-self-update]] | Update KVS-CLI |
-| [[Command-completion]] | Shell completion |
+| [`self-update`](commands/self-update) | Update KVS-CLI |
+| [`completion`](commands/completion) | Generate shell completion |
 
 ## Common Options
 
+Most commands support these options:
+
+    --format=<format>    Output format: table, json, csv, yaml, count
+    --fields=<fields>    Comma-separated list of fields to display
+    --limit=<n>          Limit number of results (default: 20)
+    --offset=<n>         Skip first N results
+    --no-truncate        Don't truncate long text
+    --path=<path>        Path to KVS installation
+
+## Output Formats
+
+KVS-CLI supports multiple output formats for easy integration with other tools:
+
+```bash
+# Default table format
+kvs video list
+
+# JSON for scripting
+kvs video list --format=json
+
+# CSV for spreadsheets
+kvs video list --format=csv
+
+# Just count
+kvs video list --format=count
+
+# IDs only (for piping)
+kvs video list --format=ids | xargs -I {} kvs video show {}
 ```
---format=<format>    Output format: table, json, csv, yaml, count
---fields=<fields>    Comma-separated list of fields
---limit=<n>          Limit results (default: 20)
---path=<path>        Path to KVS installation
+
+## Environment Variables
+
+| Variable | Description |
+|----------|-------------|
+| `KVS_PATH` | Path to KVS installation |
+| `KVS_DB_HOST` | Database host override |
+| `KVS_DB_USER` | Database user override |
+| `KVS_DB_PASS` | Database password override |
+| `KVS_DB_NAME` | Database name override |
+
+## Shell Completion
+
+Enable tab completion for your shell:
+
+```bash
+# Bash
+kvs completion bash | sudo tee /etc/bash_completion.d/kvs
+
+# Zsh
+kvs completion zsh > ~/.zsh/completion/_kvs
+
+# Fish
+kvs completion fish > ~/.config/fish/completions/kvs.fish
 ```
 
 ## Getting Help
 
 ```bash
+# General help
 kvs help
+
+# Command-specific help
 kvs help video
+kvs video --help
+
+# List all commands
 kvs list
 ```
 
-## Links
+## Contributing
 
-- [GitHub Repository](https://github.com/MaximeMichaud/kvs-cli)
-- [Issue Tracker](https://github.com/MaximeMichaud/kvs-cli/issues)
-- [Releases](https://github.com/MaximeMichaud/kvs-cli/releases)
+See [CONTRIBUTING.md](../CONTRIBUTING.md) for development setup and guidelines.
+
+## License
+
+KVS-CLI is open-source software licensed under the [MIT License](../LICENSE).

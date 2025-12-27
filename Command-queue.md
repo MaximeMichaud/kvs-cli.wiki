@@ -35,9 +35,9 @@ kvs queue <action> [id] [options]
 
 | Status | Description |
 |--------|-------------|
-| `pending` | Tasks waiting to be processed (status_id=0) |
-| `processing` | Tasks currently being processed (status_id=1) |
-| `failed` | Tasks that failed with error (status_id=2) |
+| `pending` | Tasks waiting to be processed (status\_id=0) |
+| `processing` | Tasks currently being processed (status\_id=1) |
+| `failed` | Tasks that failed with error (status\_id=2) |
 
 ## Common Task Types
 
@@ -135,10 +135,11 @@ kvs queue stats
 ```
 
 Output includes:
-- Queue status breakdown (pending/processing/failed)
-- Tasks by type (top 10)
-- Failed tasks by error code
-- Last 24 hours metrics
+
+*   Queue status breakdown (pending/processing/failed)
+*   Tasks by type (top 10)
+*   Failed tasks by error code
+*   Last 24 hours metrics
 
 ### Show task history
 

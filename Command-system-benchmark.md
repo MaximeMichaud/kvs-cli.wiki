@@ -33,44 +33,48 @@ kvs system:benchmark [options]
 
 Tests PHP-specific operations commonly used in KVS:
 
-- **Hashing**: MD5 operations (simple, session, cache key, file hashing)
-- **Serialization**: serialize/unserialize, JSON encode/decode
-- **String Operations**: str_replace, htmlspecialchars, concatenation, sprintf
-- **Regex**: Routing patterns, content parsing, email validation
-- **Math/Stats**: Statistical calculations, sorting, percentiles
-- **Arrays**: array_map, array_filter, array_column, array_merge, usort
+*   **Hashing**: MD5 operations (simple, session, cache key, file hashing)
+*   **Serialization**: serialize/unserialize, JSON encode/decode
+*   **String Operations**: str\_replace, htmlspecialchars, concatenation, sprintf
+*   **Regex**: Routing patterns, content parsing, email validation
+*   **Math/Stats**: Statistical calculations, sorting, percentiles
+*   **Arrays**: array\_map, array\_filter, array\_column, array\_merge, usort
 
 ### HTTP Response Times
 
 Measures page load times for KVS endpoints:
-- Homepage
-- Video pages
-- Category pages
-- Search functionality
+
+*   Homepage
+*   Video pages
+*   Category pages
+*   Search functionality
 
 ### Database Performance
 
 Tests common database operations:
-- Simple SELECT queries
-- JOIN queries
-- COUNT operations
-- INSERT/UPDATE/DELETE cycles
+
+*   Simple SELECT queries
+*   JOIN queries
+*   COUNT operations
+*   INSERT/UPDATE/DELETE cycles
 
 ### Cache Performance (Memcached)
 
 Tests Memcached operations:
-- SET operations (various sizes)
-- GET operations
-- DELETE operations
-- Multi-get operations
+
+*   SET operations (various sizes)
+*   GET operations
+*   DELETE operations
+*   Multi-get operations
 
 ### File I/O Performance
 
 Tests filesystem operations:
-- Small file read/write
-- Large file read/write
-- Directory operations
-- File existence checks
+
+*   Small file read/write
+*   Large file read/write
+*   Directory operations
+*   File existence checks
 
 ## Examples
 
@@ -114,50 +118,51 @@ kvs benchmark --php-container=kvs-php
 
 The benchmark displays:
 
-1. **System Information**
-   - OS, PHP version, OPcache/JIT status
-   - Database type and version
-   - Memcached version
+1.  **System Information**
+    *   OS, PHP version, OPcache/JIT status
+    *   Database type and version
+    *   Memcached version
 
-2. **CPU Performance** (grouped by category)
-   - Average time (ms)
-   - p50 and p95 percentiles
-   - Standard deviation
-   - Operations per second
+2.  **CPU Performance** (grouped by category)
+    *   Average time (ms)
+    *   p50 and p95 percentiles
+    *   Standard deviation
+    *   Operations per second
 
-3. **HTTP Response Times**
-   - Average, min, max times
-   - p50 and p95 percentiles
-   - Requests per second
+3.  **HTTP Response Times**
+    *   Average, min, max times
+    *   p50 and p95 percentiles
+    *   Requests per second
 
-4. **Database Performance**
-   - Average query time
-   - Queries per second
+4.  **Database Performance**
+    *   Average query time
+    *   Queries per second
 
-5. **Cache Performance**
-   - Operation times
-   - Operations per second
+5.  **Cache Performance**
+    *   Operation times
+    *   Operations per second
 
-6. **File I/O Performance**
-   - Read/write times
-   - Operations per second
+6.  **File I/O Performance**
+    *   Read/write times
+    *   Operations per second
 
-7. **System Metrics**
-   - Load average
-   - Memory usage
-   - CPU info
+7.  **System Metrics**
+    *   Load average
+    *   Memory usage
+    *   CPU info
 
-8. **Summary**
-   - Total benchmark time
-   - Performance score
-   - Rating (Excellent/Good/Fair/Poor)
+8.  **Summary**
+    *   Total benchmark time
+    *   Performance score
+    *   Rating (Excellent/Good/Fair/Poor)
 
 ## Comparison Mode
 
 When using `--compare`, the output shows percentage differences:
-- Green: Performance improvement
-- Yellow: Minor degradation (<10%)
-- Red: Significant degradation (>10%)
+
+*   Green: Performance improvement
+*   Yellow: Minor degradation (<10%)
+*   Red: Significant degradation (>10%)
 
 ## Use Cases
 

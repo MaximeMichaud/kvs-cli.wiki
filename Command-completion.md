@@ -100,11 +100,11 @@ source ~/.zshrc
 
 Tab completion works for:
 
-- **Commands**: `kvs vid<TAB>` → `kvs video`
-- **Subcommands**: `kvs video <TAB>` → `list`, `show`
-- **Options**: `kvs video list --<TAB>` → `--limit`, `--status`, etc.
-- **Arguments**: Context-aware suggestions
+*   **Commands**: `kvs vid<TAB>` → `kvs video`
+*   **Subcommands**: `kvs video <TAB>` → `list`, `show`
+*   **Options**: `kvs video list --<TAB>` → `--limit`, `--status`, etc.
+*   **Arguments**: Context-aware suggestions
 
 ## See Also
 
-- [[Installation|Installation]] - Full installation guide
+*   \[\[Installation|Installation]] - Full installation guide

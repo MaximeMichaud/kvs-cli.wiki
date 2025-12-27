@@ -30,31 +30,29 @@ kvs debug --info
 
 Output:
 
-```
-Debug Information
-=================
+    Debug Information
+    =================
 
-Environment
------------
- PHP Version     8.2.15
- PHP Binary      /usr/bin/php
- Memory Limit    256M
- Timezone        UTC
- OS              Linux 6.18.1-2-cachyos
+    Environment
+    -----------
+     PHP Version     8.2.15
+     PHP Binary      /usr/bin/php
+     Memory Limit    256M
+     Timezone        UTC
+     OS              Linux 6.18.1-2-cachyos
 
-KVS
----
- Path            /var/www/kvs
- Version         6.3.2
- Config Loaded   Yes
+    KVS
+    ---
+     Path            /var/www/kvs
+     Version         6.3.2
+     Config Loaded   Yes
 
-Database
---------
- Host            127.0.0.1
- Database        kvs_production
- Connection      OK
- Latency         2.3ms
-```
+    Database
+    --------
+     Host            127.0.0.1
+     Database        kvs_production
+     Connection      OK
+     Latency         2.3ms
 
 ### Test Database Connection
 
@@ -64,15 +62,13 @@ kvs debug --test-db
 
 Output:
 
-```
-Testing database connection...
+    Testing database connection...
 
-Connection: OK
-Server: MySQL 8.0.35
-Latency: 2.3ms
+    Connection: OK
+    Server: MySQL 8.0.35
+    Latency: 2.3ms
 
-Test query: OK
-```
+    Test query: OK
 
 ### Run System Checks
 
@@ -84,10 +80,10 @@ Similar to `kvs check` but with more verbose output.
 
 ## Aliases
 
-- `kvs debug`
+*   `kvs debug`
 
 ## See Also
 
-- [[Command-system-check|system:check]] - Health checks
-- [[Command-system-status|system:status]] - System status
-- [[Command-dev-log|dev:log]] - View logs
+*   \[\[Command-system-check|system:check]] - Health checks
+*   \[\[Command-system-status|system:status]] - System status
+*   \[\[Command-dev-log|dev:log]] - View logs
