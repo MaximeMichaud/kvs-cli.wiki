@@ -43,12 +43,11 @@ kvs benchmark --compare=baseline.json --export=current.json
 ### 1. HTTP Response Times
 
 Tests real page response times using curl:
-
-*   Homepage
-*   Video Listing
-*   Categories
-*   Search
-*   Admin Panel
+- Homepage
+- Video Listing
+- Categories
+- Search
+- Admin Panel
 
 Metrics: avg, min, max, p50, p95, p99 (in milliseconds)
 
@@ -57,61 +56,55 @@ Metrics: avg, min, max, p50, p95, p99 (in milliseconds)
 Tests actual KVS queries:
 
 **Basic Queries (page loads):**
-
-*   Video Listing (20 items)
-*   Video Count Query
-*   Category Listing + Counts
-*   LIKE Search Query
-*   User Lookup (prepared statement)
+- Video Listing (20 items)
+- Video Count Query
+- Category Listing + Counts
+- LIKE Search Query
+- User Lookup (prepared statement)
 
 **Heavy Queries (cron-style):**
-
-*   Category Summary (JOIN with aggregation)
-*   Stats Aggregation (30 days grouping)
-*   Complex JOIN (5 tables with GROUP\_CONCAT)
+- Category Summary (JOIN with aggregation)
+- Stats Aggregation (30 days grouping)
+- Complex JOIN (5 tables with GROUP_CONCAT)
 
 **Write Operations:**
-
-*   INSERT (temp table)
-*   UPDATE Counter
+- INSERT (temp table)
+- UPDATE Counter
 
 Metrics: avg (ms), queries/sec
 
 ### 3. Cache Performance (Memcached)
 
 Tests KVS-style caching patterns:
-
-*   Simple GET/SET operations
-*   Large value operations (~50KB page content)
-*   Bulk operations (multi-get/set with 100 keys)
-*   KVS Page Cache pattern (MD5 hash keys)
+- Simple GET/SET operations
+- Large value operations (~50KB page content)
+- Bulk operations (multi-get/set with 100 keys)
+- KVS Page Cache pattern (MD5 hash keys)
 
 Metrics: avg, p50, p95, p99, ops/sec, hit ratio
 
 ### 4. File I/O Performance
 
 Tests KVS file operations:
-
-*   Serialize/Unserialize (config arrays)
-*   Language file serialization (~500 strings)
-*   Config load (file\_get\_contents + unserialize)
-*   File reads (1KB, 10KB, 100KB)
-*   File writes (10KB, with fsync)
-*   Directory operations (scandir, glob, filemtime)
+- Serialize/Unserialize (config arrays)
+- Language file serialization (~500 strings)
+- Config load (file_get_contents + unserialize)
+- File reads (1KB, 10KB, 100KB)
+- File writes (10KB, with fsync)
+- Directory operations (scandir, glob, filemtime)
 
 Metrics: avg, min, max, ops/sec
 
 ### 5. System Information
 
 Collected automatically:
-
-*   PHP version, SAPI, OPcache, JIT status
-*   Database type (MySQL/MariaDB) and version
-*   Memcached version
-*   Loaded extensions (memcached, curl, gd, imagick, pdo\_mysql)
-*   CPU model and cores
-*   Memory usage
-*   Load average
+- PHP version, SAPI, OPcache, JIT status
+- Database type (MySQL/MariaDB) and version
+- Memcached version
+- Loaded extensions (memcached, curl, gd, imagick, pdo_mysql)
+- CPU model and cores
+- Memory usage
+- Load average
 
 ## JSON Export Format
 
@@ -173,29 +166,31 @@ kvs benchmark --tag=mysql-8 --compare=bench-mariadb.json
 
 ## Architecture
 
-    src/Benchmark/
-    ├── BenchmarkRunner.php   # Orchestrates all tests
-    ├── BenchmarkResult.php   # Stores results with serialization
-    ├── HttpBench.php         # HTTP response time tests
-    ├── DatabaseBench.php     # Database query tests
-    ├── CacheBench.php        # Memcached tests
-    ├── FileIOBench.php       # File I/O tests
-    └── SystemBench.php       # System info collection
+```
+src/Benchmark/
+├── BenchmarkRunner.php   # Orchestrates all tests
+├── BenchmarkResult.php   # Stores results with serialization
+├── HttpBench.php         # HTTP response time tests
+├── DatabaseBench.php     # Database query tests
+├── CacheBench.php        # Memcached tests
+├── FileIOBench.php       # File I/O tests
+└── SystemBench.php       # System info collection
 
-    src/Command/System/
-    └── BenchmarkCommand.php  # CLI command
+src/Command/System/
+└── BenchmarkCommand.php  # CLI command
+```
 
 ## Adding New Benchmarks
 
-1.  Create a new `*Bench.php` class in `src/Benchmark/`
-2.  Add recording method to `BenchmarkResult.php` (e.g., `recordMyBench()`)
-3.  Integrate in `BenchmarkRunner.php`
-4.  Add display method in `BenchmarkCommand.php`
+1. Create a new `*Bench.php` class in `src/Benchmark/`
+2. Add recording method to `BenchmarkResult.php` (e.g., `recordMyBench()`)
+3. Integrate in `BenchmarkRunner.php`
+4. Add display method in `BenchmarkCommand.php`
 
 ## Notes
 
-*   All DB write tests use temporary tables (no data pollution)
-*   Cache keys auto-expire (short TTL)
-*   File I/O tests use system temp directory
-*   HTTP tests require the server to be reachable
-*   Memcached is optional (tests skipped if not available)
+- All DB write tests use temporary tables (no data pollution)
+- Cache keys auto-expire (short TTL)
+- File I/O tests use system temp directory
+- HTTP tests require the server to be reachable
+- Memcached is optional (tests skipped if not available)
