@@ -229,6 +229,6 @@ Press Tab for auto-completion of:
 
 ## See Also
 
-*   \[\[Command-eval|eval]] - Execute inline PHP code
-*   \[\[Command-eval-file|eval-file]] - Execute PHP file
-*   \[\[Command-config|config]] - View configuration
+*   [[Command-eval|eval]] - Execute inline PHP code
+*   [[Command-eval-file|eval-file]] - Execute PHP file
+*   [[Command-config|config]] - View configuration

@@ -142,6 +142,6 @@ kvs system:status && kvs check
 
 ## See Also
 
-*   \[\[Command-system-check|system:check]] - Run health checks
-*   \[\[Command-config|config]] - View configuration
-*   \[\[Command-system-cache|system:cache]] - Manage cache
+*   [[Command-system-check|system:check]] - Run health checks
+*   [[Command-config|config]] - View configuration
+*   [[Command-system-cache|system:cache]] - Manage cache

@@ -107,4 +107,4 @@ Tab completion works for:
 
 ## See Also
 
-*   \[\[Installation|Installation]] - Full installation guide
+*   [[Installation|Installation]] - Full installation guide

@@ -181,7 +181,7 @@ done
 
 ## See Also
 
-*   \[\[Command-video-formats|video:formats]] - Manage video formats
-*   \[\[Command-video-screenshots|video:screenshots]] - Manage screenshots
-*   \[\[Command-user|user]] - Manage users
-*   \[\[Command-comment|comment]] - Manage comments
+*   [[Command-video-formats|video:formats]] - Manage video formats
+*   [[Command-video-screenshots|video:screenshots]] - Manage screenshots
+*   [[Command-user|user]] - Manage users
+*   [[Command-comment|comment]] - Manage comments

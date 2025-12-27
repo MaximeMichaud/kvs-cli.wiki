@@ -113,5 +113,5 @@ kvs maintenance off
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-maintenance|maintenance]] - Maintenance mode
+*   [[Command-system-status|system:status]] - Show system status
+*   [[Command-maintenance|maintenance]] - Maintenance mode

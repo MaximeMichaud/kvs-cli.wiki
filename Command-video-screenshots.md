@@ -139,5 +139,5 @@ done
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-video-formats|video:formats]] - Manage formats
+*   [[Command-video|video]] - Manage videos
+*   [[Command-video-formats|video:formats]] - Manage formats

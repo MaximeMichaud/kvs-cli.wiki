@@ -115,6 +115,6 @@ echo "Backup completed: $BACKUP_DIR/backup-$DATE-*.tar.gz"
 
 ## See Also
 
-*   \[\[Command-db-export|db:export]] - Export database
-*   \[\[Command-db-import|db:import]] - Import database
-*   \[\[Command-maintenance|maintenance]] - Maintenance mode
+*   [[Command-db-export|db:export]] - Export database
+*   [[Command-db-import|db:import]] - Import database
+*   [[Command-maintenance|maintenance]] - Maintenance mode

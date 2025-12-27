@@ -134,6 +134,6 @@ echo "Restore complete!"
 
 ## See Also
 
-*   \[\[Command-db-export|db:export]] - Export database
-*   \[\[Command-system-backup|system:backup]] - Full backup/restore
-*   \[\[Command-maintenance|maintenance]] - Maintenance mode
+*   [[Command-db-export|db:export]] - Export database
+*   [[Command-system-backup|system:backup]] - Full backup/restore
+*   [[Command-maintenance|maintenance]] - Maintenance mode

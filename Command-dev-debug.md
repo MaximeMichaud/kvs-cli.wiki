@@ -84,6 +84,6 @@ Similar to `kvs check` but with more verbose output.
 
 ## See Also
 
-*   \[\[Command-system-check|system:check]] - Health checks
-*   \[\[Command-system-status|system:status]] - System status
-*   \[\[Command-dev-log|dev:log]] - View logs
+*   [[Command-system-check|system:check]] - Health checks
+*   [[Command-system-status|system:status]] - System status
+*   [[Command-dev-log|dev:log]] - View logs

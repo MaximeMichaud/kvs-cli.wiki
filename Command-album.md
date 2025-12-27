@@ -135,6 +135,6 @@ kvs album list --format=json > all_albums.json
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-user|user]] - Manage users
-*   \[\[Command-comment|comment]] - Manage comments
+*   [[Command-video|video]] - Manage videos
+*   [[Command-user|user]] - Manage users
+*   [[Command-comment|comment]] - Manage comments

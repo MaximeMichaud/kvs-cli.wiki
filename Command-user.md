@@ -160,6 +160,6 @@ kvs user list --format=json | jq '.[] | select(.total_videos > 10)'
 
 ## See Also
 
-*   \[\[Command-user-purge|user:purge]] - Bulk delete users
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-comment|comment]] - Manage comments
+*   [[Command-user-purge|user:purge]] - Bulk delete users
+*   [[Command-video|video]] - Manage videos
+*   [[Command-comment|comment]] - Manage comments

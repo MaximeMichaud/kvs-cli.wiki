@@ -122,6 +122,6 @@ echo "Backup saved: $BACKUP"
 
 ## See Also
 
-*   \[\[Command-db-import|db:import]] - Import database
-*   \[\[Command-system-backup|system:backup]] - Full backup
-*   \[\[Command-maintenance|maintenance]] - Maintenance mode
+*   [[Command-db-import|db:import]] - Import database
+*   [[Command-system-backup|system:backup]] - Full backup
+*   [[Command-maintenance|maintenance]] - Maintenance mode

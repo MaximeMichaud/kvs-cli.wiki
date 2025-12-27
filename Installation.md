@@ -172,6 +172,6 @@ sudo chown $USER:$USER /usr/local/bin/kvs
 
 ## Next Steps
 
-*   \[\[Quick-Start]] - Learn basic usage
-*   \[\[Configuration]] - Advanced options
-*   \[\[Home]] - Command reference
+*   [[Quick-Start]] - Learn basic usage
+*   [[Configuration]] - Advanced options
+*   [[Home]] - Command reference

@@ -114,6 +114,6 @@ echo "Deployment completed successfully!"
 
 ## See Also
 
-*   \[\[Command-system-backup|system:backup]] - Create backups
-*   \[\[Command-system-cache|system:cache]] - Clear cache
-*   \[\[Command-system-status|system:status]] - Check status
+*   [[Command-system-backup|system:backup]] - Create backups
+*   [[Command-system-cache|system:cache]] - Clear cache
+*   [[Command-system-status|system:status]] - Check status

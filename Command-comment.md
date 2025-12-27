@@ -168,6 +168,6 @@ kvs comment list --format=json | jq '[group_by(.object_id) | .[] | {video: .[0].
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-album|album]] - Manage albums
-*   \[\[Command-user|user]] - Manage users
+*   [[Command-video|video]] - Manage videos
+*   [[Command-album|album]] - Manage albums
+*   [[Command-user|user]] - Manage users

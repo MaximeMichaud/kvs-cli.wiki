@@ -79,5 +79,5 @@ kvs plugin list --fields=name,version
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - System status
-*   \[\[Command-config|config]] - Configuration
+*   [[Command-system-status|system:status]] - System status
+*   [[Command-config|config]] - Configuration

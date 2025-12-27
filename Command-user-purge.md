@@ -88,5 +88,5 @@ kvs user:purge 0
 
 ## See Also
 
-*   \[\[Command-user|user]] - Manage users
-*   \[\[Command-comment|comment]] - Manage comments
+*   [[Command-user|user]] - Manage users
+*   [[Command-comment|comment]] - Manage comments

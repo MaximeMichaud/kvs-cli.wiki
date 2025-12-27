@@ -150,6 +150,6 @@ done
 
 ## See Also
 
-*   \[\[Command-tag|tag]] - Manage tags
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-album|album]] - Manage albums
+*   [[Command-tag|tag]] - Manage tags
+*   [[Command-video|video]] - Manage videos
+*   [[Command-album|album]] - Manage albums

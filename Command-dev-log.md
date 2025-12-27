@@ -109,5 +109,5 @@ kvs log conversion --tail=20
 
 ## See Also
 
-*   \[\[Command-dev-debug|dev:debug]] - Debug information
-*   \[\[Command-system-status|system:status]] - System status
+*   [[Command-dev-debug|dev:debug]] - Debug information
+*   [[Command-system-status|system:status]] - System status

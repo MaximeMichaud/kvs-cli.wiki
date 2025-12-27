@@ -224,5 +224,5 @@ Output:
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-system-check|system:check]] - Run health checks
+*   [[Command-system-status|system:status]] - Show system status
+*   [[Command-system-check|system:check]] - Run health checks

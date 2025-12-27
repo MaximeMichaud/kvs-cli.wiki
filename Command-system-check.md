@@ -236,6 +236,6 @@ exit 0
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-config|config]] - View configuration
-*   \[\[Command-dev-debug|dev:debug]] - Debug information
+*   [[Command-system-status|system:status]] - Show system status
+*   [[Command-config|config]] - View configuration
+*   [[Command-dev-debug|dev:debug]] - Debug information

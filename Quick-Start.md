@@ -4,7 +4,7 @@ Get up and running with KVS-CLI in 5 minutes.
 
 ## Prerequisites
 
-*   KVS-CLI \[\[Installation|installed]]
+*   KVS-CLI [[Installation|installed]]
 *   Access to a KVS installation
 
 ## Step 1: Navigate to Your KVS Installation
@@ -188,5 +188,5 @@ kvs user list --fields=email --format=csv | tail -n +2 > emails.txt
 
 ## Next Steps
 
-*   \[\[Home]] - Full command reference
-*   \[\[Configuration]] - Advanced options
+*   [[Home]] - Full command reference
+*   [[Configuration]] - Advanced options

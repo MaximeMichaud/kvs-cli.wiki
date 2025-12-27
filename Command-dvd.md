@@ -92,5 +92,5 @@ kvs dvd list --format=json > dvds.json
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-model|model]] - Manage models
+*   [[Command-video|video]] - Manage videos
+*   [[Command-model|model]] - Manage models

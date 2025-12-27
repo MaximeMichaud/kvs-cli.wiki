@@ -79,5 +79,5 @@ kvs cron optimize
 
 ## See Also
 
-*   \[\[Command-system-status|system:status]] - Show system status
-*   \[\[Command-system-check|system:check]] - Check cron status
+*   [[Command-system-status|system:status]] - Show system status
+*   [[Command-system-check|system:check]] - Check cron status

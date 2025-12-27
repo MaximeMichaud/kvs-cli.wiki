@@ -31,7 +31,7 @@ The following variables are available in your script:
 
 ## Available Classes
 
-Same as \[\[Command-eval|eval]] command:
+Same as [[Command-eval|eval]] command:
 
 *   `Video`, `User`, `Album`, `Category`, `Tag`, `DVD`, `Model_`
 *   `DB::query()`, `DB::escape()`, `DB::exec()`
@@ -164,5 +164,5 @@ foreach ($orphans as $video) {
 
 ## See Also
 
-*   \[\[Command-eval|eval]] - Execute inline PHP code
-*   \[\[Command-shell|shell]] - Interactive shell
+*   [[Command-eval|eval]] - Execute inline PHP code
+*   [[Command-shell|shell]] - Interactive shell

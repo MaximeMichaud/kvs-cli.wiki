@@ -94,6 +94,6 @@ kvs model list --format=json > models.json
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-album|album]] - Manage albums
-*   \[\[Command-dvd|dvd]] - Manage DVDs
+*   [[Command-video|video]] - Manage videos
+*   [[Command-album|album]] - Manage albums
+*   [[Command-dvd|dvd]] - Manage DVDs

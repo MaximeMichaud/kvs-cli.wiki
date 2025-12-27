@@ -123,5 +123,5 @@ kvs video:formats list 123 --format=csv
 
 ## See Also
 
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-video-screenshots|video:screenshots]] - Manage screenshots
+*   [[Command-video|video]] - Manage videos
+*   [[Command-video-screenshots|video:screenshots]] - Manage screenshots

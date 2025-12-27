@@ -141,6 +141,6 @@ done
 
 ## See Also
 
-*   \[\[Command-category|category]] - Manage categories
-*   \[\[Command-video|video]] - Manage videos
-*   \[\[Command-album|album]] - Manage albums
+*   [[Command-category|category]] - Manage categories
+*   [[Command-video|video]] - Manage videos
+*   [[Command-album|album]] - Manage albums
