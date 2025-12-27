@@ -5,66 +5,66 @@
 **Getting Started**
 
 * [[Installation]]
-* [[Quickstart|Quick Start]]
+* [[Quick-Start]]
 * [[Configuration]]
 
 ***
 
 **Content Commands**
 
-* [[Video|video]]
-* [[Album|album]]
-* [[User|user]]
-* [[User purge|user:purge]]
-* [[Comment|comment]]
-* [[Category|category]]
-* [[Tag|tag]]
-* [[Model|model]]
-* [[Dvd|dvd]]
+* [[Command-video|video]]
+* [[Command-album|album]]
+* [[Command-user|user]]
+* [[Command-user-purge|user:purge]]
+* [[Command-comment|comment]]
+* [[Command-category|category]]
+* [[Command-tag|tag]]
+* [[Command-model|model]]
+* [[Command-dvd|dvd]]
 
 ***
 
 **System Commands**
 
-* [[System status|system:status]]
-* [[System check|system:check]]
-* [[System cache|system:cache]]
-* [[System cron|system:cron]]
-* [[System backup|system:backup]]
-* [[System benchmark|system:benchmark]]
-* [[Queue|queue]]
-* [[Maintenance|maintenance]]
+* [[Command-system-status|system:status]]
+* [[Command-system-check|system:check]]
+* [[Command-system-cache|system:cache]]
+* [[Command-system-cron|system:cron]]
+* [[Command-system-backup|system:backup]]
+* [[Command-system-benchmark|system:benchmark]]
+* [[Command-queue|queue]]
+* [[Command-maintenance|maintenance]]
 
 ***
 
 **Database Commands**
 
-* [[Db export|db:export]]
-* [[Db import|db:import]]
+* [[Command-db-export|db:export]]
+* [[Command-db-import|db:import]]
 
 ***
 
 **Development Commands**
 
-* [[Eval|eval]]
-* [[Eval file|eval-file]]
-* [[Shell|shell]]
-* [[Config|config]]
-* [[Plugin|plugin]]
-* [[Cli info|cli:info]]
-* [[Dev debug|dev:debug]]
-* [[Dev log|dev:log]]
+* [[Command-eval|eval]]
+* [[Command-eval-file|eval-file]]
+* [[Command-shell|shell]]
+* [[Command-config|config]]
+* [[Command-plugin|plugin]]
+* [[Command-cli-info|cli:info]]
+* [[Command-dev-debug|dev:debug]]
+* [[Command-dev-log|dev:log]]
 
 ***
 
 **Video Commands**
 
-* [[Video formats|video:formats]]
-* [[Video screenshots|video:screenshots]]
+* [[Command-video-formats|video:formats]]
+* [[Command-video-screenshots|video:screenshots]]
 
 ***
 
 **Utility Commands**
 
-* [[Self update|self-update]]
-* [[Completion|completion]]
+* [[Command-self-update|self-update]]
+* [[Command-completion|completion]]
