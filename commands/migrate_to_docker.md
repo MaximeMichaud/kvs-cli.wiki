@@ -155,7 +155,7 @@ Best for:
 kvs migrate:package -o backup.tar.zst
 
 # Transfer and import on destination
-kvs migrate:import backup.tar.zst -d newdomain.com
+kvs migrate:import backup.tar.zst -d newdomain.com -e admin@newdomain.com
 ```
 
 ## Aliases
